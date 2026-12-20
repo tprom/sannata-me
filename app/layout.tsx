@@ -1,5 +1,4 @@
 import "./globals.css";
-import "@/components/agent/frontend/styles.css";
 import { Suspense } from "react";
 import type { Metadata, Viewport } from "next";
 import AnalyticsProvider from "@/components/analytics/AnalyticsProvider";
@@ -57,3 +56,4 @@ export default function RootLayout({ children }) {
     </html>
   );
 }
+
