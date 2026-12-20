@@ -1,6 +1,6 @@
 # SANNATA.me
 
-Next.js portal with localized pages, agent/admin panel, secured internal APIs, and production-ready analytics consent flow.
+Next.js site with localized pages and a production-ready analytics consent flow.
 
 ## Requirements
 
@@ -22,9 +22,6 @@ Use `.env.local` for local development (do not commit it). Use `.env.example` as
 
 ### Required in production
 
-- `AGENT_ADMIN_USER`
-- `AGENT_ADMIN_PASSWORD`
-- `AGENT_SESSION_SECRET`
 - `NEXT_PUBLIC_GA_MEASUREMENT_ID`
 
 ### Optional
@@ -33,9 +30,7 @@ Use `.env.local` for local development (do not commit it). Use `.env.example` as
 
 ## Security Notes
 
-- `/agent` and `/api/agent/*` are protected by session auth.
-- `/admin/login` is the entrypoint for admin auth.
-- Service routes are excluded from indexing (`robots` + response headers).
+- Security response headers are applied in `middleware.ts`.
 
 ## Build and Start
 
@@ -44,8 +39,4 @@ npm run build
 npm run start
 ```
 
-## Media Checks
 
-```bash
-npm run check:media
-```
